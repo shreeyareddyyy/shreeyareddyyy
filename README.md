@@ -1,13 +1,9 @@
 <h1 align="center">Hi, I'm Shreeya </h1>
 
 <p align="center">
-AI/ML Engineering Student | Turning data into decisions with Python & Deep Learning
+AI/ML Engineering Student | Turning data into decisions with Python & Artificial Intelligence and Machine Learning
 </p>
 
-<p align="center">
-<a href="[https://www.linkedin.com/in/shreeya-reddy-019843348/]"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:shreeyareddy09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
 
 ---
 
@@ -49,10 +45,6 @@ AI/ML Engineering Student | Turning data into decisions with Python & Deep Learn
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=shreeyareddyyy&show_icons=true&theme=default" alt="GitHub Stats"/>
-</p>
 
 ---
 
