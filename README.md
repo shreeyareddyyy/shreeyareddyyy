@@ -48,4 +48,3 @@ AI/ML Engineering Student | Turning data into decisions with Python & Artificial
 
 ---
 
-<p align="center"><i>Outside of ML: [a personal interest, e.g. photography / reading / volunteering]</i></p>
